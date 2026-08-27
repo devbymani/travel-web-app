@@ -1,0 +1,7 @@
+{
+  "errorLens.enabled": false,
+  "editor.foldingHighlight": false,
+  "inlineFold.autoFold": false,
+  "editor.renderLineHighlight": "none",
+  "powermode.enabled": false
+}
